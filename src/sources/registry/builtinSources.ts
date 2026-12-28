@@ -99,6 +99,14 @@ function neteaseChannel(
 }
 
 export const SOURCES: NewsSource[] = [
+  {
+    id: 'wasi-picks', name: '瓦斯阅读 · 每日推荐', label: '瓦斯阅读',
+    group: 'cn', kind: 'wasi', url: 'https://qnmlgb.tech/', siteUrl: 'https://qnmlgb.tech/', enabled: false,
+  },
+  {
+    id: 'wasi-daily', name: '瓦斯阅读 · 商业早报', label: '瓦斯早报',
+    group: 'cn', kind: 'wasi', url: 'https://qnmlgb.tech/daily', siteUrl: 'https://qnmlgb.tech/daily', enabled: false,
+  },
   ...CMS_STARTER_PRESETS.map(({ source }) => source),
   ...CMS_STARTERS.map(({ source }) => source),
   // —— 网易频道（旧版索引中仍返回非空列表的频道）——

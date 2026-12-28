@@ -124,6 +124,7 @@
     "test:international-sources": "npx tsx scripts/international-sources.test.ts",
     "test:deep-cn-sources": "npx tsx scripts/deep-cn-sources.test.ts",
     "test:ai-firstparty": "npx tsx scripts/ai-firstparty-sources.test.ts",
+    "test:wasi-reading": "tsx scripts/wasi-reading.test.ts",
     "test:community-sources": "npx tsx scripts/community-wechat-sources.test.ts",
     "test:eink": "npx tsx scripts/eink-mode.test.ts",
     "test:sidebar-mode": "npx tsx scripts/sidebar-mode.test.ts && node --import tsx scripts/sidebar-mode-drawer.test.tsx && node --import tsx scripts/drawer-handoff.test.tsx",
